@@ -8,21 +8,21 @@
 </div>
 
 
-**Project:** Arch Linux Fast Installer
+**Estudiante de programacion**
 <br>
-**Focus:** Hyprland, Dotfiles (HyDE, HyprLuna, End-4, Caelestia`current`)
+**Usuario Linux**
 <br>
 <br>
 <br>
 <div align="Center">
-<h1>Skills</h1>
+<h1>Conocimiento de herramientas</h1>
 </div>
 
 <div align="Center">
 
 | Website | Programming |
 | ------------- | ------------- |
-| <img src="https://skillicons.dev/icons?i=html,css,js,sass,py"/> | <img src="https://skillicons.dev/icons?i=bash,vscode,vscodium,sublime,github"/> |
+| <img src="https://skillicons.dev/icons?i=html,css,js,php,py,cs"/> | <img src="https://skillicons.dev/icons?i=vscode,linux,github"/> |
 
 </div>
 
@@ -34,7 +34,7 @@
 <div align="Center">
 <h1>Operating Systems</h1>
 
-<img src="https://skillicons.dev/icons?i=arch,linux"/>
+<img src="https://skillicons.dev/icons?i=ubuntu,linux"/>
 
 </div>
 
@@ -47,29 +47,3 @@
 
 
 
-
-<div align="Center">
-
-| CtorW's Stats | Ultimate Streak |
-| ------------- | ------------- |
-| <img src="https://bad-apple-github-readme.vercel.app/api?show_bg=1&username=CtorW">  | ![CtorW's Streak](https://github-readme-streak-stats.herokuapp.com/?user=CtorW&theme=default&hide_border=true)
-
-| Most Lang |
-| ----------|
-| ![CtorW's Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=CtorW&theme=default&show_icons=true&hide_border=true&layout=compact) |
-| <img src="https://github-profile-trophy.vercel.app/?username=CtorW"> |
-
-</div>
-
-<div align="Center">
-
-|‎ ‎ ‎ ‎ Contacts‎ ‎ ‎ ‎ |
-| ----------|
-| <details> <summary>💬Socials</summary> <img width="15px" src="https://skillicons.dev/icons?i=gmail">[Gmail](mailto:lorenceisidoro@gmail.com) <img width="15px" src="https://skillicons.dev/icons?i=discord">[Discord](https://example) <img width="15px" src="https://skillicons.dev/icons?i=instagram">[Instagram](https://example) |
-
-</div>
-
-# Last Update 
-```bash
-Last Update: July 22, 2025 | Tuesday | UTC+08:00
-```
