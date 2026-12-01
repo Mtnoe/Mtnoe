@@ -12,6 +12,7 @@
 <br>
 **Usuario Linux**
 <br>
+Diseñador de sitios web y aplicaciones de escritorio
 <br>
 <br>
 <div align="Center">
