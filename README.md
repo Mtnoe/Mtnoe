@@ -19,11 +19,20 @@
 <h1>Conocimiento de herramientas</h1>
 </div>
 
+<img 
+  src="https://raw.githubusercontent.com/MicaelliMedeiros/micaellimedeiros/master/image/computer-illustration.png" 
+  alt="illustration of a computer" 
+  min-width="400px" 
+  max-width="400px" 
+  width="400px" 
+  align="right" 
+/>
+
 <div align="Center">
 
 | Website | Programming |
 | ------------- | ------------- |
-| <img src="https://skillicons.dev/icons?i=html,css,js,php,py,cs,Bootstrap"/> | <img src="https://skillicons.dev/icons?i=vscode,linux,github"/> |
+| <img src="https://skillicons.dev/icons?i=html,css,js,php,py,cs"/> | <img src="https://skillicons.dev/icons?i=vscode,linux,github"/> |
 
 </div>
 
