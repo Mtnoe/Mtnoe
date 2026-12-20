@@ -27,7 +27,7 @@
 
 <br>
 
-## 🛠️ Stack Tecnológico
+##  Stack Tecnológico
 
 <table align="center" width="100%">
   <tr>
@@ -63,7 +63,7 @@
 
 <br>
 
-## 📊 Estadísticas de GitHub
+## Estadísticas de GitHub
 
 <div align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=Mtnoe&show_icons=true&theme=dracula&include_all_commits=true&count_private=true&hide_border=true&locale=es" alt="Estadísticas de GitHub" />
@@ -72,7 +72,7 @@
 
 <br>
 
-## 🐍 Contribuciones
+## Contribuciones
 
 <div align="center">
   <img width="90%" src="https://github.com/user-attachments/assets/767354e9-fe1e-4009-b421-2f49388bfda5" alt="Snake comiendo contribuciones" />
